@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- Bumped `actions/checkout` v4 -> v7 and `actions/setup-python` v5 -> v7 in the publish workflow (Node.js 20 deprecation)
+- Bumped the reusable `asottile/workflows` tox workflow from v1.8.1 to v1.12.0
+
 ## [0.77.0.1] - 2026-12-04
 
 ### Changed
